@@ -1,0 +1,16 @@
+C:\Users\User\Desktop\desafio-target\desafio-target\bin\Debug\net9.0\src\Infrastructure\sales.json
+C:\Users\User\Desktop\desafio-target\desafio-target\bin\Debug\net9.0\src\Infrastructure\stock.json
+C:\Users\User\Desktop\desafio-target\desafio-target\bin\Debug\net9.0\desafio-target.exe
+C:\Users\User\Desktop\desafio-target\desafio-target\bin\Debug\net9.0\desafio-target.deps.json
+C:\Users\User\Desktop\desafio-target\desafio-target\bin\Debug\net9.0\desafio-target.runtimeconfig.json
+C:\Users\User\Desktop\desafio-target\desafio-target\bin\Debug\net9.0\desafio-target.dll
+C:\Users\User\Desktop\desafio-target\desafio-target\bin\Debug\net9.0\desafio-target.pdb
+C:\Users\User\Desktop\desafio-target\desafio-target\obj\Debug\net9.0\desafio-target.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\desafio-target\desafio-target\obj\Debug\net9.0\desafio-target.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\desafio-target\desafio-target\obj\Debug\net9.0\desafio-target.AssemblyInfo.cs
+C:\Users\User\Desktop\desafio-target\desafio-target\obj\Debug\net9.0\desafio-target.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\desafio-target\desafio-target\obj\Debug\net9.0\desafio-target.dll
+C:\Users\User\Desktop\desafio-target\desafio-target\obj\Debug\net9.0\refint\desafio-target.dll
+C:\Users\User\Desktop\desafio-target\desafio-target\obj\Debug\net9.0\desafio-target.pdb
+C:\Users\User\Desktop\desafio-target\desafio-target\obj\Debug\net9.0\desafio-target.genruntimeconfig.cache
+C:\Users\User\Desktop\desafio-target\desafio-target\obj\Debug\net9.0\ref\desafio-target.dll
