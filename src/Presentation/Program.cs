@@ -150,7 +150,6 @@ namespace DesafioTarget.Presentation
             }
             Console.WriteLine();
 
-            // 3. Interest Module
             PrintSectionHeader("Módulo 3: Cálculo de Juros");
             try
             {
